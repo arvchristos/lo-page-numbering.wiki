@@ -15,4 +15,5 @@ The following pages describe essential parts of the extension, categorized by le
 * [Releasing a new version](https://github.com/arvchristos/lo-page-numbering/wiki/Releasing-a-new-version)
 
 ### Translators
+* [Using the l10n-utility](https://gitlab.com/lo_extensions/l10n-utility)
 * [Manual localization guide](https://github.com/arvchristos/lo-page-numbering/wiki/Manual-Localization-guide)
