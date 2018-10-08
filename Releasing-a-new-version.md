@@ -28,9 +28,6 @@ We have a script called `release.py` in order to automate this process. Examples
 ./release.py --OpenOffice 0.0.3 -s ../lo-page-numbering
 ```
 
-<br />
-<br />
-
 `./release.py --help`:
 
 ```

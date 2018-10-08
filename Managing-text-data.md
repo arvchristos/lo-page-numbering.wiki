@@ -7,7 +7,7 @@ For this addon, two kinds of cursors are used:
 
 
 ## View Cursors
-A view cursor, in terms of LO/OO API, is used to move across the page layout. This cursor is equivalent to the cursor shown in the UI. For this purpose, only one View cursor is instantiated in scripts, as one cursor is show to the user while editing a document. In this extension, we use View cursors to change page properties, while moving across pages, adding manual page breaks and altering page styles. 
+A view cursor, in terms of LO/OO API, is used to move across the page layout. This cursor is equivalent to the cursor shown in the UI. For this purpose, only one View cursor is instantiated in scripts, as one cursor is shown to the user while editing a document. We use View cursors to change page properties, while moving across pages, adding manual page breaks and altering page styles. 
 
 View cursor reference in Basic and Python:
 ### Basic
@@ -19,7 +19,7 @@ View cursor reference in Basic and Python:
     Doc = XSCRIPTCONTEXT.getDocument()
     ViewCursor = Doc.CurrentController.getViewCursor()
 ```
-There is a variety of View cursors in LO API, which, mainly because of the abstraction layer of Basic and Python, provide methods accessible through the getViewCursor() method [1]
+There is a variety of View cursors in LO API, which, mainly because of the abstraction layer of Basic and Python, provides methods accessible through the getViewCursor() method [1]
 
 
 | Interface     | Description   |

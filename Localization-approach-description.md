@@ -158,7 +158,7 @@ After acquiring the template, the l10n developer must create a specific director
 Each of the `LC_MESSAGES` includes a file named `base.po`. This file is just a copy of the `base.pot` template after filling each one of the translation strings (`msgstr` field) and saving with `.po` extension.
 
 ### Generating machine catalogs
-Although `.po` files are human readable, they cannot be direct;y used by gettext. The `msgfmt` tool is used to create gettext compatible catalogs (`.mo` files):
+Although `.po` files are human readable, they cannot be directly used by gettext. The `msgfmt` tool is used to create gettext compatible catalogs (`.mo` files):
 ```bash
 cd locales/en/LC_MESSAGES
 msgfmt.py -o base.mo base
@@ -266,7 +266,7 @@ def main(*args):
 
     UndoManager.enterUndoContext(_("Page Numbering"))	#There should be included all those changing operations that should be put in undo stack
 
-    # Operations for undomanagergo here
+    # Operations for undomanager go here
 
 	UndoManager.leaveUndoContext()    
 ```
